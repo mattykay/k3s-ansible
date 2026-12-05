@@ -1,5 +1,9 @@
 # Changelog (Fork)
 
+## [1.5.4] - 2026-12-05
+
+* No code changes (administrative release or forced push).
+
 ## [1.5.3] - 2026-11-18
 
 * No code changes (administrative release or forced push).
